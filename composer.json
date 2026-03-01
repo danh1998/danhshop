@@ -1,0 +1,10 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^6.9",
+        "google/recaptcha": "^1.2",
+        "firebase/php-jwt": "^6.4",
+        "google/apiclient": "^2.12.1",
+        "altorouter/altorouter": "^2.0",
+        "cocur/slugify": "^3.0"
+    }
+}
